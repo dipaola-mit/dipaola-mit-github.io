@@ -5,6 +5,12 @@
 # podcasts / press: url links out to the episode or article
 
 talks:
+  - title: AI & Higher Education
+    venue: MIT Future Fest
+    date: 2026-12-01
+    youtube_id: d1W2pqasQRE
+    description: A conversation with Eric Klopfer, Samuel Madden, and Stephen Zrike about MIT's report on AI in teaching and learning and what it means for universities everywhere.
+
   - title: A Virtue Ethics Approach to AI Literacy
     venue: AHA Seminar, MIT Media Lab
     date: 2026-10-09
