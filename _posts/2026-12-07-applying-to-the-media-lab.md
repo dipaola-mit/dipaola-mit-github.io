@@ -43,7 +43,7 @@ Familiarize yourself with the group's research and philosophy, and also understa
 
 Finally, start early! Deciding where to apply, writing your application, and getting letters of recommendation take time. They also require others' time, and many of the people you’ll need letters or feedback from get other requests close to the deadline. The sooner you share your materials, the more likely it will be that you get their undivided attention.
 
-Should I reach out to a professor before I apply to their group?
+## Should I reach out to a professor before I apply to their group?
 I am very mixed on this. I lean toward no because professors are busy, and they will likely send a standard email back since it's hard to make time to speak with everyone who applies beforehand. However, I know people that have reached out and heard back and were able to make some kind of connection (whether or not it led to them getting accepted). I think I land somewhere at, if you want to send an email that is fine, but maybe don’t expect a response– it doesn’t mean you aren’t a good candidate; it just means that professors are busy!
 
 ## What should be in my portfolio?
